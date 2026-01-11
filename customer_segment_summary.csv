@@ -1,0 +1,4 @@
+Tier,Customer_Count,Total_Revenue,Avg_Recency,Avg_Frequency,Avg_Monetary,Pct_of_Revenue
+High Value,647,5970570.01,34.74,14.01,9228.08,67.6
+Low Value,2588,1067483.42,119.95,1.84,412.47,12.1
+Medium Value,1079,1793949.84,56.37,4.99,1662.6,20.3
